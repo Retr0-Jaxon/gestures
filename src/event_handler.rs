@@ -90,7 +90,7 @@ impl EventHandler {
             config,
             event: Gesture::None,
             cache: GestureCache::new(),
-            throttle: ThrottleState::new(60),
+            throttle: ThrottleState::new(120),//FPS limit
         };
         handler.update_cache();
         handler
